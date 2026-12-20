@@ -1,0 +1,88 @@
+id: zero-cot-probe-2026
+title: 'The Illusion of Reasoning: Exposing Evasive Data Contamination in LLMs via Zero-CoT Truncation'
+year: 2026
+venue: arXiv
+authors:
+- Yifan Lan
+- Yuanpu Cao
+- Hanyu Wang
+- Lu Lin
+- Jinghui Chen
+source_role:
+- audit_failure
+verification_contract:
+- mixed
+supervision_granularity:
+- answer_level
+- token_level
+domains:
+- reasoning
+- evaluation
+- math
+training_use:
+- evaluation
+- audit
+construction_layer:
+- release_audit
+artifacts:
+  paper: https://arxiv.org/abs/2605.21856
+  arxiv: https://arxiv.org/abs/2605.21856
+  code: https://github.com/Yifan-Lan/zero-cot-probe
+  data: https://github.com/Yifan-Lan/zero-cot-probe/tree/main/dataset
+data_object:
+  unit_of_record: An original problem and a matched reference problem, each with its own correct answer.
+  prompt_source: GSM8K, MATH, GSM1K, Omni-MATH, MMLU-Pro, XFinBench
+  answer_format: A final answer without intermediate steps. The probe can also score the probability of the correct
+    answer tokens.
+  verifier_or_reward: Two model judges check generated references. The audit scores correctness and agreement with
+    the full reasoning response programmatically.
+  release_boundary: The repository includes evaluation code, problem variants and split files. Readers must generate
+    their own reference problems.
+recipe_metadata:
+  base_model: Qwen2.5-Math-7B-Instruct, Qwen3-8B
+  generator: o3-mini generates reference questions. Both o4-mini and Gemini 2.5 Flash must approve each pair.
+  filtering_rule: Reject and regenerate variants if either judge flags a change in the solution logic or an incorrect
+    answer.
+  sampling_protocol: Create six answer-preserving paraphrases per exposed problem. Test on the original questions
+    from both splits.
+  optimizer_or_scaffold: LoRA fine-tuning with SFT followed by GRPO using an accuracy reward. The audit itself requires
+    no training.
+audit:
+  source_mixture: The controlled experiments use Omni-MATH and a separate mixture of MMLU-Pro and XFinBench.
+  split: Omni-MATH has 2,172 problems per split. The multi-domain experiment has 1,325 per split. Only paraphrases
+    of split C enter fine-tuning.
+  decontamination: Reference questions change the wording, quantities and answers while retaining the operations
+    and approximate numerical scale.
+  license: MIT for the code. Check the terms of each source dataset separately.
+  lineage: Section 4.2 describes the exposure intervention. Appendices B, D, E and G document generation, prompts,
+    splits and training.
+  known_failure_modes:
+  - Changing quantities can change arithmetic difficulty even if the sequence of operations stays fixed.
+  - A short API response alone cannot establish that the model skipped internal reasoning.
+  citation_status: verified
+inclusion_reason: Track 13 covers benchmark exposure during post-training and the limits of contamination audits.
+related:
+- dvd-variant-contamination-2026
+- fragility-benchmark-contamination-detection-2025
+tags:
+- track13
+- audit
+- benchmark-contamination
+- memorization
+- chain-of-thought
+status: verified
+one_line_summary: Zero-CoT Probe tests for benchmark contamination by comparing direct answers to original questions
+  and matched variants with different answers.
+why_it_matters: A model can learn from paraphrased training problems even when a verbatim overlap check finds no
+  match. The held-out split helps gauge how much the probe responds to the edits alone.
+curation_level: L4_chinese_review_ready
+verification:
+  link_verified: true
+  artifact_verified: true
+  verified_at: '2026-12-19'
+  verified_by: card_writer
+  confidence: high
+  notes: Checked the preprint, evaluation code and data directory. The exact reference set and fine-tuning code
+    are withheld.
+category_ids:
+- audit_failure_contamination_verifier_attacks

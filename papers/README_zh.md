@@ -17,4 +17,4 @@
 | 数据生命周期 | 10 | [📈 规模化、RLVR 与推理时计算](02_data_lifecycle/10_scaling_rlvr_test_time_compute_zh.md) | 107 |
 | 数据生命周期 | 11 | [🧰 基准与评测](02_data_lifecycle/11_benchmarks_evaluation_surfaces_zh.md) | 121 |
 | 数据生命周期 | 12 | [🚀 前沿模型报告与数据披露](02_data_lifecycle/12_frontier_reports_data_disclosure_ledger_zh.md) | 104 |
-| 数据生命周期 | 13 | [🧯 审计、污染与失效模式](02_data_lifecycle/13_audit_failure_contamination_verifier_attacks_zh.md) | 104 |
+| 数据生命周期 | 13 | [🧯 审计、污染与失效模式](02_data_lifecycle/13_audit_failure_contamination_verifier_attacks_zh.md) | 105 |

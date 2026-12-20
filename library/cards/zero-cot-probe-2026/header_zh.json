@@ -1,0 +1,11 @@
+{
+  "one_line_summary_ch": "让模型分别直接回答原题与解法相同、答案不同的参考题，比较两组表现，检测基准数据污染。",
+  "reading_priority_ch": "可读",
+  "paper_type_ch": "基准数据污染检测方法",
+  "best_for_ch": "需要检查改写题是否进入后训练数据的模型评测人员。",
+  "confidence_ch": "高。已核对论文、公开评测代码和数据划分。原实验的参考题集未公开。",
+  "authors_ch": "Yifan Lan, Yuanpu Cao, Hanyu Wang, Lu Lin, Jinghui Chen",
+  "category_ids": [
+    "audit_failure_contamination_verifier_attacks"
+  ]
+}

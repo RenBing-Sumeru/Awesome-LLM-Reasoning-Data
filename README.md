@@ -8,7 +8,7 @@
 [![Paper](https://img.shields.io/badge/arXiv-2606.02113-b31b1b)](https://arxiv.org/abs/2606.02113)
 [![Website](https://img.shields.io/badge/website-live-0f766e)](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/)
 [![Ask](https://img.shields.io/badge/Ask-demo%20preview-7c3aed)](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/ask/)
-[![Cards](https://img.shields.io/badge/cards-1285-2563eb)](library/cards/)
+[![Cards](https://img.shields.io/badge/cards-1286-2563eb)](library/cards/)
 [![Tracks](https://img.shields.io/badge/tracks-14%2F14-0f766e)](papers/README.md)
 [![Must read](https://img.shields.io/badge/must%20read-676-ea580c)](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
@@ -50,7 +50,7 @@ Pick the path that matches your goal:
 
 | Date | Update |
 |---|---|
-| 2026-08-17 | All **14 tracks** are integrated. The library holds **1285 published cards** with **23130 bilingual sections**. |
+| 2026-08-17 | All **14 tracks** are integrated. The library holds **1286 published cards** with **23148 bilingual sections**. |
 | 2026-08-17 | Collapsed papers filed under more than one entry_id, folded the facet vocabulary onto `library/vocabulary.yaml`, and made every Chinese field Chinese-only. |
 | 2026-08-17 | Rebuilt the site, READMEs, and track pages from the library, so every count here is reproducible. **241 cards** stay unpublished by review. |
 
@@ -61,10 +61,10 @@ Pick the path that matches your goal:
 
 | Metric | Count |
 |---|---:|
-| Published cards | 1285 |
+| Published cards | 1286 |
 | Tracks with cards | 14 / 14 |
 | Must-read cards | 676 |
-| Bilingual sections | 23130 |
+| Bilingual sections | 23148 |
 | Held back by review | 241 |
 
 </details>
@@ -220,12 +220,12 @@ DeepSeek-R1, Kimi, Qwen, Magistral, Phi, Nemotron, RLVR reports, and what each f
 </details>
 
 <details>
-<summary><code>13</code> <b><a href="papers/02_data_lifecycle/13_audit_failure_contamination_verifier_attacks.md">🧯 Audit & Failure Modes</a></b> · 104 cards</summary>
+<summary><code>13</code> <b><a href="papers/02_data_lifecycle/13_audit_failure_contamination_verifier_attacks.md">🧯 Audit & Failure Modes</a></b> · 105 cards</summary>
 
 Benchmark contamination, search-time leakage, hidden lineage, reward hacking, verifier gaming, LLM-as-judge attacks, spurious rewards, and reproducibility failures.
 
 - Best for: Use this track when you want to know how reasoning-data claims can fail and how to audit them before reuse.
-- Verified by: Mixed 88, Unknown 7, Judgment required 7, Programmatic 4, Environmental 2
+- Verified by: Mixed 89, Unknown 7, Judgment required 7, Programmatic 4, Environmental 2
 
 </details>
 

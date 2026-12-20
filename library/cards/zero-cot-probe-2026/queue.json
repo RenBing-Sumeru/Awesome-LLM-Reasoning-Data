@@ -1,0 +1,14 @@
+{
+  "title": "The Illusion of Reasoning: Exposing Evasive Data Contamination in LLMs via Zero-CoT Truncation",
+  "candidate_links": {
+    "paper": "https://arxiv.org/abs/2605.21856",
+    "code": "https://github.com/Yifan-Lan/zero-cot-probe",
+    "data": "https://github.com/Yifan-Lan/zero-cot-probe/tree/main/dataset"
+  },
+  "manual_annotation": {
+    "search_status": "candidate"
+  },
+  "category_ids": [
+    "audit_failure_contamination_verifier_attacks"
+  ]
+}

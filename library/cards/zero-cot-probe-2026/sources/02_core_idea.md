@@ -1,0 +1,1 @@
+Ask for the final answer immediately, then repeat the test on a matched problem with a different answer. For example, dividing 48 tickets among 6 groups gives 8 per group. Rewording the story keeps 8 correct. Changing the quantities to 54 tickets and 9 groups preserves division but makes 6 correct. A model that recalls the old answer loses that advantage on the new problem.

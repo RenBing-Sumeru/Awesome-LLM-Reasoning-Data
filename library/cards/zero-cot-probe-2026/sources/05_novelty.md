@@ -1,0 +1,1 @@
+The probe combines two interventions that address different ambiguities. Omitting the written solution limits the opportunity to recompute both answers. Changing the answer tests whether a familiar question retains an advantage when ordinary paraphrasing would preserve the same target. The evaluator can run the accuracy comparison with text outputs alone.

@@ -1,0 +1,1 @@
+Yifan Lan、Yuanpu Cao、Hanyu Wang、Lu Lin、Jinghui Chen，2026 年。[《The Illusion of Reasoning: Exposing Evasive Data Contamination in LLMs via Zero-CoT Truncation》](https://arxiv.org/abs/2605.21856)，arXiv:2605.21856，第 2 版。作者公开了[评测代码](https://github.com/Yifan-Lan/zero-cot-probe)和[数据划分](https://github.com/Yifan-Lan/zero-cot-probe/tree/main/dataset)。复现实验时需自行生成参考题，原实验使用的参考题未公开。

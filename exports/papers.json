@@ -22716,6 +22716,64 @@
     "card": "https://github.com/RenBing-Sumeru/Awesome-LLM-Reasoning-Data/tree/main/library/cards/optimal-transport-test-time-verification-2026"
   },
   {
+    "entry_id": "zero-cot-probe-2026",
+    "title": "The Illusion of Reasoning: Exposing Evasive Data Contamination in LLMs via Zero-CoT Truncation",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Yifan Lan",
+      "Yuanpu Cao",
+      "Hanyu Wang",
+      "Lu Lin",
+      "Jinghui Chen"
+    ],
+    "tracks": [
+      "audit_failure_contamination_verifier_attacks"
+    ],
+    "priority": "可读",
+    "facets": {
+      "source_role": [
+        "audit_failure"
+      ],
+      "verification_contract": [
+        "mixed"
+      ],
+      "supervision_granularity": [
+        "answer_level",
+        "token_level"
+      ],
+      "training_use": [
+        "evaluation",
+        "audit"
+      ],
+      "construction_layer": [
+        "release_audit"
+      ]
+    },
+    "domains": [
+      "reasoning",
+      "evaluation",
+      "math"
+    ],
+    "tags": [
+      "track13",
+      "audit",
+      "benchmark-contamination",
+      "memorization",
+      "chain-of-thought"
+    ],
+    "one_line_summary": {
+      "en": "Zero-CoT Probe tests for benchmark contamination by comparing direct answers to original questions and matched variants with different answers.",
+      "zh": "让模型分别直接回答原题与解法相同、答案不同的参考题，比较两组表现，检测基准数据污染。"
+    },
+    "primary_link": "https://arxiv.org/abs/2605.21856",
+    "artifacts": {
+      "code": "https://github.com/Yifan-Lan/zero-cot-probe",
+      "data": "https://github.com/Yifan-Lan/zero-cot-probe/tree/main/dataset"
+    },
+    "card": "https://github.com/RenBing-Sumeru/Awesome-LLM-Reasoning-Data/tree/main/library/cards/zero-cot-probe-2026"
+  },
+  {
     "entry_id": "impact-posttraining-contamination-2026",
     "title": "The Impact of Post-training on Data Contamination",
     "year": 2026,

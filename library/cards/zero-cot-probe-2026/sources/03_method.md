@@ -1,0 +1,3 @@
+For each original problem, the authors generate a reference that changes the wording and quantities while preserving the operations and approximate scale. Two independent judges check the solution and answer. The authors prefill an answer prefix for open models or request only the answer through a closed API.
+
+Across paired items, the probe compares accuracy, agreement with full-chain answers, and, when available, the probabilities of the first and all correct answer tokens. It uses McNemar’s test for binary outcomes and a bootstrap for continuous scores. Section 3.6 maps the one-sided p-value to a bound on the evidence for contamination.
