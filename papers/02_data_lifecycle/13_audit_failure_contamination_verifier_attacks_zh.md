@@ -2,7 +2,7 @@
 
 > 基准污染、检索期泄漏、隐藏谱系、奖励投机、验证器博弈、大模型评审攻击、虚假奖励与可复现性失效。
 
-[返回全部方向](../README_zh.md) · [项目网站](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/) · **104** 张卡片 · **56** 必读
+[返回全部方向](../README_zh.md) · [项目网站](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/) · **105** 张卡片 · **56** 必读
 
 当你想知道推理数据的结论会怎样失效、以及复用前该如何审计它时，用这个方向。
 
@@ -70,6 +70,7 @@
 | [Soft Contamination Means Benchmarks Test Shallow Generalization](https://arxiv.org/abs/2602.12413) | 2026 | arXiv preprint arXiv:2602.12413 | 未知 | [卡片](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/#card=soft-contamination-means-benchmarks-test-shallow-generalization-2026) |
 | [Spurious Rewards Paradox: Mechanistically Understanding How RLVR Activates Memorization Shortcuts in LLMs](https://arxiv.org/abs/2601.11061) | 2026 | ICML 2026 | 程序化 | [卡片](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/#card=spurious-rewards-paradox-mechanistically-understanding-how-rlvr-activates-memori-2026) |
 | [SrDetection: Self-Referential Leakage Detection for Code Large Language Models](https://aclanthology.org/volumes/2026.findings-acl/) | 2026 | Findings of ACL 2026 | 混合 | [卡片](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/#card=srdetection-2026) |
+| [The Illusion of Reasoning: Exposing Evasive Data Contamination in LLMs via Zero-CoT Truncation](https://arxiv.org/abs/2605.21856) | 2026 | arXiv | 混合 | [卡片](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/#card=zero-cot-probe-2026) |
 | [The Impact of Post-training on Data Contamination](https://openreview.net/forum?id=GFDSGlEks2) | 2026 | NeurIPS 2025 | 混合 | [卡片](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/#card=impact-posttraining-contamination-2026) |
 | [Time to Impeach LLM-as-a-Judge: Programs are the Future of Evaluation](https://arxiv.org/abs/2506.10403) | 2026 | ICML 2025 Workshop on Programmatic Representations for Agent Learning | 混合 | [卡片](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/#card=programs-future-evaluation-2026) |
 | [TrustJudge: Inconsistencies of LLM-as-a-Judge and How to Alleviate Them](https://openreview.net/forum?id=UwkNZPZ9Rl) | 2026 | ICLR 2026 | 混合 | [卡片](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/#card=trustjudge-2026) |

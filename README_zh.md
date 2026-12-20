@@ -8,7 +8,7 @@
 [![Paper](https://img.shields.io/badge/arXiv-2606.02113-b31b1b)](https://arxiv.org/abs/2606.02113)
 [![Website](https://img.shields.io/badge/website-live-0f766e)](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/)
 [![Ask](https://img.shields.io/badge/Ask-demo%20preview-7c3aed)](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/ask/)
-[![Cards](https://img.shields.io/badge/cards-1285-2563eb)](library/cards/)
+[![Cards](https://img.shields.io/badge/cards-1286-2563eb)](library/cards/)
 [![Tracks](https://img.shields.io/badge/tracks-14%2F14-0f766e)](papers/README_zh.md)
 [![Must read](https://img.shields.io/badge/must%20read-676-ea580c)](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
@@ -50,7 +50,7 @@
 
 | 日期 | 更新内容 |
 |---|---|
-| 2026-08-17 | **14 个方向**全部接入，卡片库有 **1285 张已发布卡片**、**23130 个双语章节**。 |
+| 2026-08-17 | **14 个方向**全部接入，卡片库有 **1286 张已发布卡片**、**23148 个双语章节**。 |
 | 2026-08-17 | 合并了同一论文的重复条目，把各方向的词表归并到 `library/vocabulary.yaml`，并让每个中文字段不再混入英文。 |
 | 2026-08-17 | 站点、README 与方向页全部由卡片库重建，因此这里的每个数字都可复现。**241 张卡片**因审核未通过而不发布。 |
 
@@ -61,10 +61,10 @@
 
 | 指标 | 数量 |
 |---|---:|
-| 已发布卡片 | 1285 |
+| 已发布卡片 | 1286 |
 | 已接入方向 | 14 / 14 |
 | 必读卡片 | 676 |
-| 双语章节 | 23130 |
+| 双语章节 | 23148 |
 | 审核未通过 | 241 |
 
 </details>
@@ -220,12 +220,12 @@ DeepSeek-R1, Kimi, Qwen, Magistral, Phi, Nemotron, RLVR reports, and what each f
 </details>
 
 <details>
-<summary><code>13</code> <b><a href="papers/02_data_lifecycle/13_audit_failure_contamination_verifier_attacks_zh.md">🧯 审计、污染与失效模式</a></b> · 104 张卡片</summary>
+<summary><code>13</code> <b><a href="papers/02_data_lifecycle/13_audit_failure_contamination_verifier_attacks_zh.md">🧯 审计、污染与失效模式</a></b> · 105 张卡片</summary>
 
 Benchmark contamination, search-time leakage, hidden lineage, reward hacking, verifier gaming, LLM-as-judge attacks, spurious rewards, and reproducibility failures.
 
 - 适合读者: 当你想知道推理数据的结论会怎样失效、以及复用前该如何审计它时，用这个方向。
-- 验证方式: 混合 88, 未知 7, 需评审 7, 程序化 4, 环境判定 2
+- 验证方式: 混合 89, 未知 7, 需评审 7, 程序化 4, 环境判定 2
 
 </details>
 

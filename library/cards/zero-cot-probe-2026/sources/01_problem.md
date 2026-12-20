@@ -1,0 +1,1 @@
+Suppose a model trained on six rewrites of a math problem, each with the same numbers and answer. An exact text search may miss the overlap. A high score on the original question is also ambiguous because the model might solve it from scratch. How can an evaluator test whether the model has a special advantage on familiar questions without seeing the training corpus?

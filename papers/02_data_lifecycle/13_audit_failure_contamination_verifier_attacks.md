@@ -2,7 +2,7 @@
 
 > Benchmark contamination, search-time leakage, hidden lineage, reward hacking, verifier gaming, LLM-as-judge attacks, spurious rewards, and reproducibility failures.
 
-[Back to all tracks](../README.md) · [Project website](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/) · **104** cards · **56** Read first
+[Back to all tracks](../README.md) · [Project website](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/) · **105** cards · **56** Read first
 
 Use this track when you want to know how reasoning-data claims can fail and how to audit them before reuse.
 
@@ -70,6 +70,7 @@ Use this track when you want to know how reasoning-data claims can fail and how 
 | [Soft Contamination Means Benchmarks Test Shallow Generalization](https://arxiv.org/abs/2602.12413) | 2026 | arXiv preprint arXiv:2602.12413 | Unknown | [Card](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/#card=soft-contamination-means-benchmarks-test-shallow-generalization-2026) |
 | [Spurious Rewards Paradox: Mechanistically Understanding How RLVR Activates Memorization Shortcuts in LLMs](https://arxiv.org/abs/2601.11061) | 2026 | ICML 2026 | Programmatic | [Card](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/#card=spurious-rewards-paradox-mechanistically-understanding-how-rlvr-activates-memori-2026) |
 | [SrDetection: Self-Referential Leakage Detection for Code Large Language Models](https://aclanthology.org/volumes/2026.findings-acl/) | 2026 | Findings of ACL 2026 | Mixed | [Card](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/#card=srdetection-2026) |
+| [The Illusion of Reasoning: Exposing Evasive Data Contamination in LLMs via Zero-CoT Truncation](https://arxiv.org/abs/2605.21856) | 2026 | arXiv | Mixed | [Card](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/#card=zero-cot-probe-2026) |
 | [The Impact of Post-training on Data Contamination](https://openreview.net/forum?id=GFDSGlEks2) | 2026 | NeurIPS 2025 | Mixed | [Card](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/#card=impact-posttraining-contamination-2026) |
 | [Time to Impeach LLM-as-a-Judge: Programs are the Future of Evaluation](https://arxiv.org/abs/2506.10403) | 2026 | ICML 2025 Workshop on Programmatic Representations for Agent Learning | Mixed | [Card](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/#card=programs-future-evaluation-2026) |
 | [TrustJudge: Inconsistencies of LLM-as-a-Judge and How to Alleviate Them](https://openreview.net/forum?id=UwkNZPZ9Rl) | 2026 | ICLR 2026 | Mixed | [Card](https://renbing-sumeru.github.io/Awesome-LLM-Reasoning-Data/#card=trustjudge-2026) |

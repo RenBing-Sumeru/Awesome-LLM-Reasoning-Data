@@ -1,0 +1,1 @@
+A change in numbers can introduce carrying, rounding or extra cases. Such differences can produce an apparent gap without prior exposure. A closed API may also perform hidden reasoning before returning a short answer. The score summarizes evidence across a benchmark. It cannot establish membership for a particular example or quantify how many leaderboard points exposure caused.
